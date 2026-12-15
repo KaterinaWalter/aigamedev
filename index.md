@@ -33,16 +33,19 @@ This site assumes some programming experience. New to coding or Unity? The [Star
   <dt>🚀 Start Here <span class="label label-green">Live</span></dt>
   <dd>Setup, a Unity crash course for programmers, and the context block to paste into every AI chat.</dd>
   <dt>🧠 Design for Learning <span class="label label-green">Live</span></dt>
-  <dd>Aligning learning objectives with game mechanics, feedback, scaffolding, and assessment, grounded in MDA, LeBlanc's kinds of fun, Squire, Gee, and Flanagan. Each page comes with a paired prompt for brainstorming, mapping, or critiquing your concept.</dd>
-  <dt>🧩 Unity 2D Prompts <span class="label label-yellow">Coming soon</span></dt>
-  <dd>Common learning-game patterns: branching scenarios, feedback systems, drag-and-drop sorting, hints, and player data logging.</dd>
+  <dd>Aligning learning objectives with game mechanics, LM-GM mapping, feedback, scaffolding, and attitude change, grounded in LeBlanc's MDA, Squire, Gee, and Kaufman, Flanagan & Seidman. Each page comes with a paired prompt for brainstorming, mapping, or critiquing your concept.</dd>
+  <dt>🧩 Unity 2D Prompts <span class="label label-green">Live</span></dt>
+  <dd>Common learning-game patterns: branching scenarios, feedback systems, drag-and-drop sorting, and player data logging.</dd>
   <dt>🛠️ Worked Examples <span class="label label-yellow">Coming soon</span></dt>
   <dd>Full prompt sequences that take you from an empty project to a playable prototype.</dd>
+  <dt>🐞 Debugging & Code Review <span class="label label-green">Live</span></dt>
+  <dd>Prompts for explaining errors, tracking down NullReferenceExceptions, reviewing AI-generated code for outdated APIs, and refactoring into components.</dd>
   <dt>📚 Resources <span class="label label-green">Live</span></dt>
   <dd>Reading list, glossary, free assets, and more learning links.</dd>
 </dl>
   </div>
 </html>
+ 
 
 ---
 
