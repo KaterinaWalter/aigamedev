@@ -55,6 +55,6 @@ Run one prompt at a time, and get it working in Unity before moving on. Small, t
 | Pattern | What it builds | Design page it supports |
 |:--|:--|:--|
 | [Branching Scenarios]({% link docs/unity/branching-scenarios.md %}) | Choices with consequences, built from content files | [Aligning Objectives]({% link docs/design/aligning-objectives.md %}), [Attitude & Behavior Change]({% link docs/design/attitude-behavior-change.md %}) |
-| Feedback Systems | How the game world reacts to success and failure | [Feedback Design]({% link docs/design/feedback-design.md %}) |
-| Drag-and-Drop Sorting | Sorting, matching, and classifying items | [LM-GM Mapping]({% link docs/design/lm-gm-mapping.md %}) |
-| Player Data Logging | A record of player actions, exported to CSV | [LM-GM Mapping]({% link docs/design/lm-gm-mapping.md %}) |
+| [Feedback Systems]({% link docs/unity/feedback-systems.md %}) | How the game world reacts to success and failure | [Feedback Design]({% link docs/design/feedback-design.md %}) |
+| [Drag-and-Drop Sorting]({% link docs/unity/drag-and-drop-sorting.md %}) | Sorting, matching, and classifying items | [LM-GM Mapping]({% link docs/design/lm-gm-mapping.md %}) |
+| [Player Data Logging]({% link docs/unity/player-data-logging.md %}) | A record of player actions, exported to CSV | [LM-GM Mapping]({% link docs/design/lm-gm-mapping.md %}) |
