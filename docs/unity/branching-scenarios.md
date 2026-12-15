@@ -24,7 +24,7 @@ Build a scenario system where all of the **content** (situations, choices, and w
 
 **Design check before you build.** A branching scenario where every situation has one right answer and the rest lead to "Try again" is a quiz with a story attached. Aim for choices with real tradeoffs, where different choices lead to different consequences the player can learn from.
 
-> **NOTE:** See [Aligning Objectives]({% link docs/design/aligning-objectives.md %}) for why this matters, and [Feedback Design]({% link docs/design/feedback-design.md %}) for making consequences informative.
+> **NOTE:** See [Aligning Objectives]({% link docs/design/aligning-objectives.md %}) for why this matters, and [Feedback Design]({% link docs/design/feedback-design.md %}) for making consequences informative. To build that feedback, see [Feedback Systems]({% link docs/unity/feedback-systems.md %}).
 
 </div>
 
@@ -105,13 +105,13 @@ If the AI gives you one big script that does everything, ask it to split the con
   <div>
 <dl>
   <dt>Buttons appear but don't respond to clicks</dt>
-  <dd>The scene is missing an <strong>EventSystem</strong>. Unity normally adds one with your first Canvas. If it's gone, add it with <strong>GameObject → UI → Event System</strong>.</dd>
+  <dd>The scene is missing an <strong>EventSystem</strong>. Unity normally adds one with your first Canvas. If it's gone, add it with <strong>GameObject → UI (Canvas) → Event System</strong> (the menu is called just <strong>UI</strong> in older versions).</dd>
   <dt>Every button goes to the same node</dt>
   <dd>A classic C# bug: in a <code>for</code> loop, the button click handlers all capture the same loop variable. Ask the AI: <em>"All my choice buttons go to the same place. Fix the closure capture in the loop."</em></dd>
   <dt>Old buttons pile up</dt>
   <dd>The runner isn't destroying the previous node's buttons before making new ones.</dd>
   <dt>Content changes "stick" after you stop playing</dt>
-  <dd>Changes made to a ScriptableObject asset during Play mode in the editor are saved to the asset. That's why the prompt says not to store runtime state on them. If the AI's code writes to the asset (like marking a node as visited), ask it to keep that data in the runner instead.</dd>
+  <dd>If your code changes a ScriptableObject asset during Play mode in the editor, the change doesn't reset when you stop playing, so the next test starts from the changed version. (In a built game, the assets can only be read, so this only bites you in the editor.) That's why the prompt says not to store runtime state on them. If the AI's code writes to the asset (like marking a node as visited), ask it to keep that data in the runner instead.</dd>
   <dt>NullReferenceException when you press Play</dt>
   <dd>An Inspector slot is empty, or a choice has no next node assigned. Check the error's line number to see which one.</dd>
 </dl>
@@ -123,6 +123,6 @@ If the AI gives you one big script that does everything, ask it to split the con
 ## 🔀 Variations
 
 - **Consequences that add up.** Give choices effects on variables (trust, budget, health) that change which nodes the player can reach later. Ask: *"Add a simple variable system. Choices can change variables, and choices can require a minimum value to appear."*
-- **Log every choice.** Combine this pattern with Player Data Logging to see which paths players take.
+- **Log every choice.** Combine this pattern with [Player Data Logging]({% link docs/unity/player-data-logging.md %}) to see which paths players take.
 - **Tune the on-message ratio.** For games aimed at attitude or behavior change, mix on-message and off-message scenarios. Because the content lives in assets, you can adjust the mix without touching code. See [Designing for Attitude & Behavior Change]({% link docs/design/attitude-behavior-change.md %}).
 - **Use a narrative tool for big scenarios.** If you're writing dozens of nodes, clicking through the Inspector gets slow. [Ink](https://www.inklestudios.com/ink/) is a free scripting language for branching stories, with a Unity integration. Ask the AI how to swap it in for the ScriptableObjects.
